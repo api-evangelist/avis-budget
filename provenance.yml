@@ -8,6 +8,9 @@ artifacts:
   authentication/avis-budget-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  capabilities/avis-budget-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
   certification/observations-2026-11-11.jsonl:
     method: unknown
     evidence: no authorship recorded
@@ -50,10 +53,13 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -120,6 +126,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/avis-budget-lifecycle.yml:
